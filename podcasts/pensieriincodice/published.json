@@ -12,7 +12,8 @@
     "ep151/sb1",
     "ep151/sb2",
     "ep151/sb3",
-    "ep152/sb1"
+    "ep152/sb1",
+    "ep152/sb2"
   ],
   "telegram": [
     "ep148/sb1",
@@ -25,7 +26,8 @@
     "ep151/sb1",
     "ep151/sb2",
     "ep151/sb3",
-    "ep152/sb1"
+    "ep152/sb1",
+    "ep152/sb2"
   ],
   "telegram:peer:me": [
     "ep150/sb2",
@@ -34,7 +36,8 @@
     "ep150/sb5",
     "ep151/sb1",
     "ep151/sb3",
-    "ep152/sb1"
+    "ep152/sb1",
+    "ep152/sb2"
   ],
   "telegram:peer:@pensieriincodice": [
     "ep150/sb2",
@@ -44,7 +47,8 @@
     "ep151/sb1",
     "ep151/sb2",
     "ep151/sb3",
-    "ep152/sb1"
+    "ep152/sb1",
+    "ep152/sb2"
   ],
   "telegram:peer:@pensieriincodicecommunity": [
     "ep150/sb2",
@@ -53,7 +57,8 @@
     "ep150/sb5",
     "ep151/sb1",
     "ep151/sb3",
-    "ep152/sb1"
+    "ep152/sb1",
+    "ep152/sb2"
   ],
   "instagram": [
     "ep150/sb1",
@@ -64,6 +69,7 @@
     "ep151/sb1",
     "ep151/sb2",
     "ep151/sb3",
-    "ep152/sb1"
+    "ep152/sb1",
+    "ep152/sb2"
   ]
 }
