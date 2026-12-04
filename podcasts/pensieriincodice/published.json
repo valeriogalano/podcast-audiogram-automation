@@ -13,7 +13,8 @@
     "ep151/sb2",
     "ep151/sb3",
     "ep152/sb1",
-    "ep152/sb2"
+    "ep152/sb2",
+    "ep152/sb3"
   ],
   "telegram": [
     "ep148/sb1",
@@ -27,7 +28,8 @@
     "ep151/sb2",
     "ep151/sb3",
     "ep152/sb1",
-    "ep152/sb2"
+    "ep152/sb2",
+    "ep152/sb3"
   ],
   "telegram:peer:me": [
     "ep150/sb2",
@@ -48,7 +50,8 @@
     "ep151/sb2",
     "ep151/sb3",
     "ep152/sb1",
-    "ep152/sb2"
+    "ep152/sb2",
+    "ep152/sb3"
   ],
   "telegram:peer:@pensieriincodicecommunity": [
     "ep150/sb2",
@@ -70,6 +73,7 @@
     "ep151/sb2",
     "ep151/sb3",
     "ep152/sb1",
-    "ep152/sb2"
+    "ep152/sb2",
+    "ep152/sb3"
   ]
 }
